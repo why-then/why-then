@@ -1,8 +1,8 @@
 # Patrick Henry · Why Then
 
-**Product and technology leadership for commerce platforms and practical AI.**
+**Product leadership for commerce software and applied AI.**
 
-I help teams make the hard calls: what to build, what to stop, and what needs to be true before it ships. I use prototypes to test those decisions, not to skip them.
+My strongest move is spotting when a team is building the wrong thing, then making the next decision concrete. When customers needed reporting and a better interface, I stopped work on a Slack-only product instead of adding more commands. I use AI and prototypes to test a product decision before asking a team to commit to it.
 
 [Why Then](https://whythen.us) · [My engineering work](https://github.com/MrPatrickHenry)
 
@@ -18,12 +18,9 @@ I help teams make the hard calls: what to build, what to stop, and what needs to
 
 - **Commerce and partner platforms:** Worked on merchant and affiliate products at Rakuten, including configuration and reporting for white-label bank partners.
 - **Enterprise delivery:** Contributed to two production releases of PwC's Concourse platform, including the Save It integration.
-- **Product judgment:** Stopped work on a Slack-only product when customers showed us they needed reporting and a better interface. The right move was changing the product, not adding more commands.
 
-## Work with me
+## Work with Why Then
 
-**For hiring teams:** I’m interested in senior product and technology roles with ownership of a meaningful product outcome, particularly commerce platforms, integrations, and applied AI.
+I offer fractional product and technology leadership to established commerce software companies. Bring me a roadmap tradeoff you can't settle or a partner launch that's stuck. Your team owns the build; I own the product and technology decisions we agree to delegate.
 
-**For businesses:** Through Why Then, I offer fractional product and technology leadership for established commerce software companies. I help settle roadmap tradeoffs and unblock partner launches. Your team owns the build; I own the decisions we agree to delegate.
-
-[Get in touch through Why Then](https://whythen.us)
+[Talk to me about what’s stuck](https://whythen.us)
